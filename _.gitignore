@@ -1,0 +1,9 @@
+# Power BI local cache and temp files
+.pbi/
+*.pbix.tmp
+*.pbids.bak
+~$*
+
+# OS files
+.DS_Store
+Thumbs.db
