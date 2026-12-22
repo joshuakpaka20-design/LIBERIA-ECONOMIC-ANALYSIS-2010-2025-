@@ -25,7 +25,6 @@ Full write-up with charts' data, tables and recommendations: **[ANALYSIS.md](ANA
 - **Note:** Power Query applies corrections on top of the CSV for several columns (inflation, population growth, internet, electricity, exports, imports for all years; GDP, population and GDP per capita for 2010-2015). The dashboard shows the corrected values.
 - **Missing data:** 2025 trade, internet and electricity figures are not yet published. The dashboard falls back to the latest year with data (2024).
 
-> TODO before publishing: confirm the source of GDP growth % and of 2016-2025 GDP, population and GDP per capita, and whether 2025 values are actuals or estimates.
 
 ## Data model
 
