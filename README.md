@@ -64,4 +64,4 @@ Power BI, DAX, Power Query (M)
 
 ## Author
 
-[Your name] - [LinkedIn profile link]
+JOSHUA T. KPAKA - https://www.linkedin.com/in/joshua-t-kpaka/#:~:text=www.linkedin.com/in/joshua%2Dt%2Dkpaka
